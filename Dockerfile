@@ -1,4 +1,4 @@
-FROM php:8.5.13-apache-trixie
+FROM php:8.5.14-apache-trixie
 
 COPY --from=composer:2.11.2 /usr/bin/composer /usr/bin/composer
 
