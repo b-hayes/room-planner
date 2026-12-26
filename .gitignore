@@ -31,3 +31,4 @@ test/coverage/
 *.cer
 *.crt
 *.log
+/backups/
