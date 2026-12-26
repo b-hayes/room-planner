@@ -6,7 +6,7 @@ RED=$'\e[31m'; GREEN=$'\e[32m'; BLUE=$'\e[34m'; CYAN=$'\e[36m'; RESET=$'\e[0m'
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DATA_DIR="$ROOT/data"
 ENV_FILE="$ROOT/prod.env"
-DEST_BASE=/array/backup
+DEST_BASE="$ROOT/backups"
 KEEP=7
 
 usage() {
@@ -14,7 +14,7 @@ usage() {
 ${BLUE}Room Planner backup${RESET}
 
 Copies the app state (data/) and the optional prod.env secrets file to a
-timestamped dir on the array. data/ is a plain log file, so it is copied live.
+timestamped dir. data/ is a plain log file, so it is copied live.
 
 Usage: bin/backup.sh [options]
 
